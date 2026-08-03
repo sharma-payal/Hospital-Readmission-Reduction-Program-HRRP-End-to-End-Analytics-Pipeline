@@ -1,0 +1,35 @@
+{
+    "pipeline_status": "Success",
+    "national_overview": {
+        "total_unique_hospitals": 2833,
+        "high_risk_case_percentage": 48.15,
+        "national_avg_excess_ratio": 1.0018
+    },
+    "highest_risk_condition": {
+        "measure": "READM-30-CABG-HRRP",
+        "penalty_rate_pct": 49.89,
+        "avg_excess_ratio": 1.0018
+    },
+    "top_5_at_risk_states": [
+        {
+            "State": "MA",
+            "state_avg_readmission_ratio": 1.0344
+        },
+        {
+            "State": "NJ",
+            "state_avg_readmission_ratio": 1.0277
+        },
+        {
+            "State": "FL",
+            "state_avg_readmission_ratio": 1.0229
+        },
+        {
+            "State": "IL",
+            "state_avg_readmission_ratio": 1.0194
+        },
+        {
+            "State": "MS",
+            "state_avg_readmission_ratio": 1.0141
+        }
+    ]
+}
