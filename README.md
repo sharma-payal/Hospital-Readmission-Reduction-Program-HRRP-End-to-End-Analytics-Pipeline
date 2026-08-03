@@ -1,4 +1,4 @@
-## Hospital Readmissions Reduction Program (HRRP) Analytics Pipeline**
+## Hospital Readmissions Reduction Program (HRRP) Analytics Pipeline
 * An end-to-end data engineering and analytics solution designed to process, clean, and model Medicare hospital readmission data.
 * This project automates the workflow from raw CSV ingestion to MySQL database storage, targeted SQL analytics, and automated executive KPI reporting.
 
